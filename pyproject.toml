@@ -9,6 +9,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "Jens Tirsvad Nielsen" }]
 # Toolchain verified on 2026-10-07 (MIL-001 task 1): Python 3.13.14, Tk 8.6 and
 # colorgram.py 1.2.0 with Pillow 12.3.0. Pillow is pulled in by colorgram.py.
+# Pillow moved to 13.0.0 on 2026-12-18: 12.3.0 has known vulnerabilities.
 dependencies = [
     "colorgram.py==1.2.0",
 ]
@@ -21,7 +22,7 @@ Documentation = "https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/018-hi
 [dependency-groups]
 dev = [
     "mypy==2.4.0",
-    "pillow==12.3.0",
+    "pillow==13.0.0",
     "pytest==9.1.1",
     "ruff==0.16.10",
 ]
